@@ -1,5 +1,5 @@
 
-Repositori ini berisi implementasi praktis pemrosesan citra digital dan pengolahan video menggunakan Python. Terdapat tiga skrip utama dengan cakupan materi berikut:
+Repositori ini berisi implementasi praktis pemrosesan citra digital dan pengolahan video menggunakan Python. Terdapat lima skrip utama dengan cakupan materi berikut:
 
 # 1. `1-Intro.py` — Pengenalan Pemrosesan Citra & Video
 * Membaca Citra (Read Image): Mengimpor citra dari direktori lokal ke dalam matriks data.
